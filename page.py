@@ -1,5 +1,5 @@
 from selenium.webdriver.common.by import By
-import time
+
 
 class UrbanRoutesPage:
     FROM_LOCATOR = (By.ID, 'from')
@@ -29,7 +29,6 @@ class UrbanRoutesPage:
         self.driver = driver
 
     def enter_from_location(self, from_text):
-        time.sleep(2)
         self.driver.find_element(*self.FROM_LOCATOR).send_keys(from_text)
 
     def enter_to_location(self, to_text):

@@ -19,7 +19,8 @@ class TestUrbanRoutes:
 
     def test_personal_taxi(self):
         # Etapa 1: Abra o aplicativo e atualize a URL após iniciar o servidor
-        self.driver.get('https://cnt-3526f730-9081-4950-9e41-4f74eb90b9fe.containerhub.tripleten-services.com?lng=pt')
+        self.driver.get('https://cnt-d5e4fb9d-70b4-4745-b342-f143b3ff6e61.containerhub.tripleten-services.com?lng=pt')
+        time.sleep(2)
 
         # Crie uma instância da classe de página
         urban_routes_main_page = UrbanRoutesPage(self.driver)
